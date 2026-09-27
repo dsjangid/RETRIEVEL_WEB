@@ -498,6 +498,8 @@ button, a, input, select, textarea {
   right: 0 !important;
   bottom: 0 !important;
   width: 100% !important;
+  max-height: calc(100vh - 64px) !important;
+  max-height: calc(100dvh - 64px) !important;
   background-color: rgba(5, 6, 8, 0.98) !important;
   backdrop-filter: blur(24px);
   -webkit-backdrop-filter: blur(24px);
