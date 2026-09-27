@@ -408,6 +408,12 @@ button, a, input, select, textarea {
   display: block;
 }
 
+.nav-dropdown-wrapper:last-child .nav-dropdown-menu,
+.nav-dropdown-wrapper:nth-last-child(2) .nav-dropdown-menu {
+  left: auto;
+  right: 0;
+}
+
 .dropdown-item {
   display: block;
   padding: 7px 11px;
