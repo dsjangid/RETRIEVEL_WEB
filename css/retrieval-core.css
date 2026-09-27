@@ -807,6 +807,7 @@ button, a, input, select, textarea {
   font-family: var(--font-mono);
   font-size: 13px;
   line-height: 1;
+  transition: transform 0.25s var(--ease-apple), background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
 .faq-item.active .faq-icon {
