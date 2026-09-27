@@ -618,6 +618,7 @@ button, a, input, select, textarea {
 
 @media (hover: hover) and (pointer: fine) {
   .bento-card:hover, .touch-card:hover, .glass-card:hover {
+    border-color: var(--border-highlight);
     border-color: var(--border-medium);
     background-color: transparent;
   }
