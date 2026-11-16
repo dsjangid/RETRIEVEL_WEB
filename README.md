@@ -41,7 +41,7 @@ RETRIEVAL-WEB/
 - **28 Integrated Service Portals**: Full coverage across Recoveries, VIP Whitelisting, Removals, Lookups, Verification (IG, FB, X, TG, WA), Knowledge Panels, Wikipedia, and ORM.
 - **iPhone-First Architecture**: Viewport-fit optimization, safe area insets (`safe-top`, `safe-bottom`), and touch targets configured with `touch-action: manipulation`.
 - **Atmospheric Glow UI**: Dark obsidian palette, dynamic viewport metrics, and smooth cubic-bezier accordion physics.
-- **Direct Official Contacts**: Integrated links for Telegram Admin (`@unban777`), Official Channel (`@retrieval`), and support email (`support@retrieval.co.in`).
+- **Direct Official Contacts**: Integrated links for Telegram Admin (`@unban777`), Official Channel (`@retrievalx`), and support email (`support@retrieval.co.in`).
 - **Floating Telegram Action Widget**: Bottom-right floating action console for instant case initiation.
 
 ---
@@ -63,7 +63,7 @@ python3 -m http.server 3000
 
 - **Domain**: [retrieval.co.in](https://retrieval.co.in)
 - **Direct Admin**: [@unban777](https://t.me/unban777)
-- **Official Channel**: [@retrieval](https://t.me/retrieval)
+- **Official Channel**: [@retrievalx](https://t.me/retrievalx)
 - **Email**: [support@retrieval.co.in](mailto:support@retrieval.co.in)
 
 ---
